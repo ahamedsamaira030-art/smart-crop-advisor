@@ -1,4 +1,4 @@
 ### To run tests
 
-cd server/testing
+cd server/ml/testing
 python [filename].py
