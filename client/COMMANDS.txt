@@ -1,0 +1,4 @@
+### To run dev server
+
+cd client
+npm run dev
