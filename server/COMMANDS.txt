@@ -1,4 +1,15 @@
-### To run tests
+### Initialize a .ts backend
+
+npm init -y
+npm i express
+npm install -D typescript tsx @types/node @types/express
+npx tsc --init
+
+### Run server
+
+node "./src/server.ts"
+
+### Run tests
 
 cd server/ml/testing
 python [filename].py
