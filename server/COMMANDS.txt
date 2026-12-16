@@ -1,12 +1,13 @@
 ### Initialize a .ts backend
 
+cd server
 npm init -y
-npm i express
 npm install -D typescript tsx @types/node @types/express
 npx tsc --init
 
 ### Run server
 
+cd server
 node "./src/server.ts"
 
 ### Run tests

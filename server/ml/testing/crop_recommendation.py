@@ -6,8 +6,8 @@ from pathlib import Path
 
 os.chdir(Path.cwd())
 
-model = joblib.load('../model/crop_recommendation_model.joblib')
-scaler = joblib.load('../model/crop_recommendation_scaler.joblib')
+model = joblib.load('model/crop_recommendation_model.joblib')
+scaler = joblib.load('model/crop_recommendation_scaler.joblib')
 
 test_data = pd.DataFrame([
     # Sample 1: High rainfall & humidity -> expects rice
