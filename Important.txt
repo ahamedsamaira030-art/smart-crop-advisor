@@ -1,1 +1,6 @@
 Crop recommendation dataset - https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset/data
+Plant disease dataset - https://www.tensorflow.org/datasets/catalog/plant_village
+
+Documentations:
+https://scikit-learn.org/stable/modules/tree.html
+https://www.tensorflow.org/tutorials/images/transfer_learning
