@@ -13,7 +13,7 @@
     "@vitejs/plugin-react": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "react-router-dom": "latest",
+    "react-router-dom": "^7.18.8",
     "tailwindcss": "^4.3.3",
     "vite": "latest"
   }

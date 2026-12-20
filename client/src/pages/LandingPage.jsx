@@ -127,8 +127,8 @@ export default function LandingPage() {
               className="flex items-center gap-2 font-display text-xl font-extrabold"
               to="/"
             >
-              <BrandMark />
-              KrishiMitra
+              {/* <BrandMark /> */}
+              Project
             </Link>
             <nav className="flex items-center gap-4 text-sm sm:gap-6">
               <a
@@ -144,7 +144,7 @@ export default function LandingPage() {
                 How it works
               </a>
               <button
-                onClick={() => navigate("/app")}
+                onClick={() => navigate("/login")}
                 className="rounded-xl bg-farm-gold px-4 py-2.5 font-semibold text-[#1b1500]"
               >
                 Log in
@@ -318,7 +318,7 @@ export default function LandingPage() {
           <div className="flex flex-wrap gap-3">
             {/* Create free account button */}
             <button
-              onClick={() => navigate("/app")}
+              onClick={() => navigate("/login")}
               className="rounded-xl bg-farm-gold px-5 py-3 font-semibold text-[#1b1500]"
             >
               Create free account
@@ -326,7 +326,7 @@ export default function LandingPage() {
 
             {/* I already have one button */}
             <button
-              onClick={() => navigate("/app")}
+              onClick={() => navigate("/login")}
               className="rounded-xl border border-white/60 px-5 py-3 font-semibold"
             >
               I already have one

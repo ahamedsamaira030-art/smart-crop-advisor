@@ -24,8 +24,7 @@ export default function DashboardShell({
           className="mb-5 hidden items-center gap-2 font-display text-xl font-extrabold md:flex"
           to="/"
         >
-          <BrandMark />
-          KrishiMitra
+          Project
         </Link>
         {navItems.map(([id, icon, label]) => (
           <button
