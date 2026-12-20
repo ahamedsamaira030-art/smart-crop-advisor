@@ -4,3 +4,8 @@ Plant disease dataset - https://www.tensorflow.org/datasets/catalog/plant_villag
 Documentations:
 https://scikit-learn.org/stable/modules/tree.html
 https://www.tensorflow.org/tutorials/images/transfer_learning
+
+Might be useful:
+https://soilhealth.dac.gov.in/home
+https://bhoomigeoportal-nbsslup.in/IndianNationalSoilGrid/?_t=1797686456822
+https://bhoomigeoportal-nbsslup.in/UNSIS/
